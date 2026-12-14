@@ -1,0 +1,6 @@
+# These files run the slide viewer and are not part of the presentation's subject matter.
+/app.js -linguist-detectable
+/index.html -linguist-detectable
+/site.css -linguist-detectable
+/presentation.svg -linguist-detectable
+/video.svg -linguist-detectable
